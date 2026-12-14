@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hallo, ich bin Mohamed 👋
 
-<!--
-**mohamedalhaddad05/mohamedalhaddad05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Student der **Elektrotechnik für Künstliche Intelligenz** an der TH Deggendorf.
+Ich baue Schaltungen, messe Signale und programmiere Mikrocontroller – und interessiere mich für die Verbindung von Hardware und KI.
 
-Here are some ideas to get you started:
+🔎 Aktuell suche ich ein **Praxissemester** in Elektronik, Embedded Systems oder Messtechnik.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Schwerpunkte
+- ⚡ Analoge & digitale Elektronik (OPV, Filter, Flip-Flops, GAL/Altera)
+- 📈 Messtechnik & Datenerfassung (Oszilloskop, Arduino, LabVIEW)
+- 🧰 Tools: MATLAB · LTspice · LabVIEW · C++ (Arduino) · Python
+
+### Links
+- 🌐 Portfolio: [mohamedalhaddad05.github.io](https://mohamedalhaddad05.github.io)
+- 💼 LinkedIn: [linkedin.com/in/mohamed-alhaddad-eai](https://www.linkedin.com/in/mohamed-alhaddad-eai)
+
+🗣️ Deutsch · English · العربية
